@@ -1,8 +1,10 @@
+## ZenDragon Valheim Mods
+
 Please submit any feedback or bug reports via the [Issues](https://github.com/ZenDragonX/ZenMods_Valheim/issues) section.  When reporting a bug please specify the name of the ZenMod in question and provide a detailed description of what the issue is.
 
 If you would like to discuss the mods or just say hi come find me on [Discord](https://discord.gg/fw968xhV).
 
-Find these mods available on [Thunderstore](https://thunderstore.io/c/valheim/p/ZenDragon/)
+Mods available on [Thunderstore](https://thunderstore.io/c/valheim/p/ZenDragon/)
 
 - ZenBehive
 - ZenBossStone
