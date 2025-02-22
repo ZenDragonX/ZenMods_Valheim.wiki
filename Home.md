@@ -4,24 +4,16 @@ Please submit any feedback or bug reports via the [Issues](https://github.com/Ze
 
 If you would like to discuss the mods or just say hi come find me on [Discord](https://discord.gg/fw968xhV).
 
-Mods available on [Thunderstore](https://thunderstore.io/c/valheim/p/ZenDragon/)
+## Improve Your Experience
 
-- ZenBehive
-- ZenBossStone
-- ZenBreeding
-- ZenCombat
-- ZenCompass
-- ZenConstruction
-- ZenHoverItem
-- ZenItemStands
-- ZenMap
-- ZenPath
-- ZenRaids
-- ZenRecycle
-- ZenRedecorate
-- ZenSign
-- ZenTargeting
-- ZenTerrain
-- ZenUI
-- ZenUseItem
-- ZenWorldSettings
+### [CORE](https://thunderstore.io/c/valheim/p/ZenDragon/ZenModpack_CORE/)
+
+The full collection of all Zen MODS:
+
+- Radically improved QoL
+- Incredible performance
+- Pre-configured
+- 100% Gamepad support
+- Spectacularly immersive
+
+Enjoy!
