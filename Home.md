@@ -6,7 +6,7 @@ If you would like to discuss the mods or just say hi come find me on [Discord](h
 
 ## Improve Your Experience
 
-### [CORE](https://thunderstore.io/c/valheim/p/ZenDragon/ZenModpack_CORE/)
+### [CORE MODS](https://thunderstore.io/c/valheim/p/ZenDragon/ZenModpack_CORE/)
 
 The full collection of all Zen MODS:
 
