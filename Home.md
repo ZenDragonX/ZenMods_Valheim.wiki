@@ -1,4 +1,4 @@
-# ZenDragon Valheim Mods
+# ZenMods
 
 These mods are designed to enhance the Valheim experience with additional QoL and improvements to the core game experience WITHOUT altering the balance or diverging from the vanilla gameplay.  They polish already exitsting ideas within the Valheim game itself while adding additional ease of use features such as:
 - Signs that can show the container contents
