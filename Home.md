@@ -23,7 +23,7 @@ These mods are designed to enhance the Valheim experience with additional QoL an
 
 ## Public Showcase Server
 
-Log in try out the full ZENHEIM experience on our free public test server:
+Log in try out the full ZENHEIM experience on the open beta server:
 
 https://asgard.rocks
 
