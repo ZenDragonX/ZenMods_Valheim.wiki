@@ -20,8 +20,16 @@ These mods are designed to enhance the Valheim experience with additional QoL an
 - Improved cart handling and distribute contents of your cart automatically to nearby chests.
 - Limit terrain deformation for enhanced challenge.
 - Use items directly from your inventory without needing to put them on the 1-8 hotbar first.
-  
-### TEST THE MOD BY ITSELF WITHOUT OTHER MODS BEFORE PRESUMING THE MOD IS BROKEN.
+
+## Public Showcase Server
+
+Log in try out the full ZENHEIM experience on our free public test server:
+
+https://asgard.rocks
+
+### Reporting Issues
+
+**TEST THE MOD BY ITSELF WITHOUT OTHER MODS BEFORE PRESUMING THE MOD IS BROKEN.**
 
 Use this area to submit any feedback or bug reports via the [Issues](https://github.com/ZenDragonX/ZenMods_Valheim/issues) section.  When reporting a bug please specify the name of the ZenMod in question and provide a detailed description of what the issue is. 
 
