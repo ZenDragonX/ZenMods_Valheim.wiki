@@ -23,7 +23,7 @@ These mods are designed to enhance the Valheim experience with additional QoL an
 
 ## Public Showcase Server
 
-Log in try out the full ZENHEIM experience, pre-configured and ready to play:
+Log in to the full ZENHEIM experience, pre-configured and ready to play:
 
 https://asgard.rocks
 
